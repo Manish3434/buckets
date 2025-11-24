@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Alert Button Example</title>
+</head>
+<body>
+  <h1>Alert Button Demo</h1>
+
+  <!-- Button that triggers an alert -->
+  <button id="alertBtn">Click me</button>
+
+  <script>
+    // Get the button by id
+    const btn = document.getElementById('alertBtn');
+
+    // Add a click event listener that shows an alert
+    btn.addEventListener('click', () => {
+      alert('Hello — this is an alert box!');
+    });
+  </script>
+</body>
+</html>
